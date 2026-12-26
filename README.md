@@ -49,6 +49,8 @@ Completed – Beginner Level.
 
 ## Author
 
-Mohammad Javid Amiri
+**Mohammad Javid Amiri**
+
+Computer Science Student | Python Learner
 
 Computer Science Student | Python Learner
