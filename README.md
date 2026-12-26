@@ -53,4 +53,3 @@ Completed – Beginner Level.
 
 Computer Science Student | Python Learner
 
-Computer Science Student | Python Learner
